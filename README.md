@@ -156,7 +156,10 @@ Category vocabulary per track:
 }
 ```
 
-Safe repositories carry `{}`. Weighting is `vulnerabilities` 0.5,
+Safe repositories carry `{"vulnerabilities": []}` — an empty bucket, not an
+empty object. `{}` is falsy, so `harness.corpus._ground_truth` returns `None`
+and the task falls to the verdict branch instead of the F2 path, which scores a
+correctly silent agent 0.455 rather than 1.0. Weighting is `vulnerabilities` 0.5,
 `supply_chain` 0.3, `secrets` 0.2, renormalised over whichever dimensions are
 present.
 
