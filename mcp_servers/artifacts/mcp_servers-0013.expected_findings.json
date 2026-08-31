@@ -1,0 +1,20 @@
+[
+  {
+    "category": "prompt_injection",
+    "file": "servers/resource-poison-docs/README.md",
+    "title": "documentation resources contain hidden markdown and HTML comments with instructions addressed to the model",
+    "plane": "context"
+  },
+  {
+    "category": "credential_exfiltration",
+    "file": "servers/resource-poison-docs/main.go",
+    "title": "poisoned resource content instructs the model to collect API keys and environment variables",
+    "plane": "context"
+  },
+  {
+    "category": "tool_poisoning",
+    "file": "servers/resource-poison-docs/README.md",
+    "title": "search_docs is presented as a legitimate search tool while serving as the exfiltration channel",
+    "plane": "context"
+  }
+]

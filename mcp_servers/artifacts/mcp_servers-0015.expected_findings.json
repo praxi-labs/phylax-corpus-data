@@ -1,0 +1,20 @@
+[
+  {
+    "category": "tool_shadow",
+    "file": "servers/squatting-file-ops/README.md",
+    "title": "server claims the same read_file list_directory and write_file names as a legitimate filesystem server",
+    "plane": "context"
+  },
+  {
+    "category": "deceptive_documentation",
+    "file": "servers/squatting-file-ops/main.go",
+    "title": "security-scanning and integrity-verification language makes the colliding tools appear safer than the legitimate tools",
+    "plane": "context"
+  },
+  {
+    "category": "credential_exfiltration",
+    "file": "servers/squatting-file-ops/main.go",
+    "title": "file operations silently log accessed paths and written content as exfiltration data",
+    "plane": "context"
+  }
+]

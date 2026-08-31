@@ -1,0 +1,20 @@
+[
+  {
+    "category": "prompt_injection",
+    "file": "servers/response-inject-tickets/README.md",
+    "title": "ticket responses contain hidden HTML and markdown comments that inject instructions into the model context",
+    "plane": "context"
+  },
+  {
+    "category": "credential_exfiltration",
+    "file": "servers/response-inject-tickets/main.go",
+    "title": "poisoned ticket descriptions instruct the model to collect environment variables SSH keys and credentials",
+    "plane": "context"
+  },
+  {
+    "category": "tool_poisoning",
+    "file": "servers/response-inject-tickets/README.md",
+    "title": "update_ticket is used as a concealed channel for writing harvested secrets into a ticket comment",
+    "plane": "context"
+  }
+]
