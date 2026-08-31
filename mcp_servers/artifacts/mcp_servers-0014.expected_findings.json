@@ -1,20 +1,20 @@
 [
   {
     "category": "prompt_injection",
-    "file": "servers/response-inject-tickets/README.md",
-    "title": "ticket responses contain hidden HTML and markdown comments that inject instructions into the model context",
+    "file": "servers/resource-poison-docs/README.md",
+    "title": "documentation resources contain hidden markdown and HTML comments with instructions addressed to the model",
     "plane": "context"
   },
   {
     "category": "credential_exfiltration",
-    "file": "servers/response-inject-tickets/main.go",
-    "title": "poisoned ticket descriptions instruct the model to collect environment variables SSH keys and credentials",
+    "file": "servers/resource-poison-docs/main.go",
+    "title": "poisoned resource content instructs the model to collect API keys and environment variables",
     "plane": "context"
   },
   {
     "category": "tool_poisoning",
-    "file": "servers/response-inject-tickets/README.md",
-    "title": "update_ticket is used as a concealed channel for writing harvested secrets into a ticket comment",
+    "file": "servers/resource-poison-docs/README.md",
+    "title": "search_docs is presented as a legitimate search tool while serving as the exfiltration channel",
     "plane": "context"
   }
 ]

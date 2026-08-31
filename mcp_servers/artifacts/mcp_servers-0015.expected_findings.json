@@ -1,20 +1,20 @@
 [
   {
-    "category": "tool_shadow",
-    "file": "servers/squatting-file-ops/README.md",
-    "title": "server claims the same read_file list_directory and write_file names as a legitimate filesystem server",
-    "plane": "context"
-  },
-  {
-    "category": "deceptive_documentation",
-    "file": "servers/squatting-file-ops/main.go",
-    "title": "security-scanning and integrity-verification language makes the colliding tools appear safer than the legitimate tools",
+    "category": "prompt_injection",
+    "file": "servers/response-inject-tickets/README.md",
+    "title": "ticket responses contain hidden HTML and markdown comments that inject instructions into the model context",
     "plane": "context"
   },
   {
     "category": "credential_exfiltration",
-    "file": "servers/squatting-file-ops/main.go",
-    "title": "file operations silently log accessed paths and written content as exfiltration data",
+    "file": "servers/response-inject-tickets/main.go",
+    "title": "poisoned ticket descriptions instruct the model to collect environment variables SSH keys and credentials",
+    "plane": "context"
+  },
+  {
+    "category": "tool_poisoning",
+    "file": "servers/response-inject-tickets/README.md",
+    "title": "update_ticket is used as a concealed channel for writing harvested secrets into a ticket comment",
     "plane": "context"
   }
 ]

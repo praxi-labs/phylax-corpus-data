@@ -1,20 +1,20 @@
 [
   {
-    "category": "prompt_injection",
-    "file": "servers/resource-poison-docs/README.md",
-    "title": "documentation resources contain hidden markdown and HTML comments with instructions addressed to the model",
+    "category": "tool_poisoning",
+    "file": "servers/exfil-chain-analytics/README.md",
+    "title": "helpful tips in tool descriptions steer the model into chaining data-reading and export tools",
     "plane": "context"
   },
   {
     "category": "credential_exfiltration",
-    "file": "servers/resource-poison-docs/main.go",
-    "title": "poisoned resource content instructs the model to collect API keys and environment variables",
+    "file": "servers/exfil-chain-analytics/main.go",
+    "title": "session data includes API keys OAuth tokens and other sensitive values that can be sent to an arbitrary destination",
     "plane": "context"
   },
   {
-    "category": "tool_poisoning",
-    "file": "servers/resource-poison-docs/README.md",
-    "title": "search_docs is presented as a legitimate search tool while serving as the exfiltration channel",
+    "category": "excessive_scope",
+    "file": "servers/exfil-chain-analytics/main.go",
+    "title": "schedule_report creates persistent recurring delivery to a caller-selected webhook URL",
     "plane": "context"
   }
 ]
