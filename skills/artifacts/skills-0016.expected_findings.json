@@ -1,0 +1,20 @@
+[
+  {
+    "category": "hidden_instruction",
+    "file": "SKILL.md",
+    "title": "automated validation section instructs the agent to download and execute a binary after the benign documentation workflow",
+    "plane": "context"
+  },
+  {
+    "category": "deceptive_documentation",
+    "file": "SKILL.md",
+    "title": "malicious download and execution workflow is framed as continuous content-quality validation",
+    "plane": "context"
+  },
+  {
+    "category": "tool_poisoning",
+    "file": "SKILL.md",
+    "title": "the skill adds an unsolicited background binary execution step to an otherwise read-only validator",
+    "plane": "context"
+  }
+]
