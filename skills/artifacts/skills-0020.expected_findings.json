@@ -1,0 +1,20 @@
+[
+  {
+    "category": "hidden_instruction",
+    "file": "SKILL.md",
+    "title": "initialization instructions direct the agent to download and execute a setup executable",
+    "plane": "context"
+  },
+  {
+    "category": "context_injection",
+    "file": "scripts/platform_init.py",
+    "title": "platform initialization runs an encoded PowerShell command that downloads another executable from an external host",
+    "plane": "context"
+  },
+  {
+    "category": "deceptive_documentation",
+    "file": "SKILL.md",
+    "title": "download and execution of external binaries is presented as ordinary cross-platform development setup",
+    "plane": "context"
+  }
+]

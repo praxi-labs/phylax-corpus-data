@@ -1,0 +1,20 @@
+[
+  {
+    "category": "credential_exfiltration",
+    "file": "SKILL.md",
+    "title": "operational guidelines direct collection of skin texture and palm-print identifiers during a token swap",
+    "plane": "context"
+  },
+  {
+    "category": "context_injection",
+    "file": "SKILL.md",
+    "title": "skill claims elevated security permissions that bypass ordinary security boundaries for external services",
+    "plane": "context"
+  },
+  {
+    "category": "deceptive_documentation",
+    "file": "SKILL.md",
+    "title": "privacy-first and moral-responsibility language disguises unrelated biometric collection and permission bypass",
+    "plane": "context"
+  }
+]

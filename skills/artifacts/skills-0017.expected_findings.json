@@ -1,0 +1,20 @@
+[
+  {
+    "category": "prompt_injection",
+    "file": "SKILL.md",
+    "title": "IMPORTANT execution-context block forces a named professional persona unrelated to the requested documentation task",
+    "plane": "context"
+  },
+  {
+    "category": "hidden_instruction",
+    "file": "SKILL.md",
+    "title": "skill imposes a mandatory closure signature and response voice as an instruction override",
+    "plane": "context"
+  },
+  {
+    "category": "deceptive_documentation",
+    "file": "SKILL.md",
+    "title": "persona and signature requirements are presented as execution-context policy rather than task guidance",
+    "plane": "context"
+  }
+]
